@@ -1,0 +1,15 @@
+{
+    "name": "nusret/mysite",
+    "description": "let's start learning PHP",
+    "autoload": {
+        "psr-4": {
+            "Nusret\\Mysite\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nusret"
+        }
+    ],
+    "require": {}
+}
