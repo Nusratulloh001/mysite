@@ -1,0 +1,60 @@
+App
+ |->Classes (Прочих классов)
+ |->Controllers
+ |->Models
+ |->Pages (Лежать файлы страницы)
+ |->Layouts (Фрагменты страницы)
+ |->main.php (Файл который занимается собранием и передает все на index.php)
+
+public
+ |->css
+ |->js
+ |->sources
+ |->index.php
+
+configs
+ |-> проче конфиг файлы (не .env)
+
+Проче файли
+
+
+
+
+
+mysite/
+├── App/
+│   ├── Controllers/
+│   │   ├── HomeController.php
+│   │   ├── LoginController.php
+│   │   └── SigninController.php
+│   ├── Models/
+│   │   └── User.php
+│   ├── Classes/
+│   │   ├── Connection.php
+│   │   └── Router.php          ← роутер тоже сюда
+│   ├── Views/                   ← переименовал бы Pages → Views (стандартный термин)
+│   │   ├── login.view.php
+│   │   ├── signin.view.php
+│   │   └── about.view.php
+│   ├── Layouts/
+│   │   ├── header.php
+│   │   ├── footer.php
+│   │   └── main.php
+│   └── Helpers/
+│       └── functions.php
+│
+├── public/
+│   ├── css/
+│   ├── js/
+│   ├── sources/                 ← если это изображения/прочие ассеты
+│   ├── index.php                ← Front Controller, единственная точка входа
+│   └── .htaccess                ← rewrite-правила
+│
+├── configs/
+│   ├── config.php
+│   └── routes.php               ← список маршрутов отдельно от роутера
+│
+├── .env
+├── .gitignore
+├── composer.json
+└── vendor/
