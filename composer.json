@@ -3,7 +3,7 @@
     "description": "let's start learning PHP",
     "autoload": {
         "psr-4": {
-            "Nusret\\Mysite\\": "src/"
+            "App\\": "App/"
         }
     },
     "authors": [
@@ -11,5 +11,7 @@
             "name": "Nusret"
         }
     ],
-    "require": {}
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
 }

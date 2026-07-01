@@ -2,18 +2,21 @@
 
 
 
-class Connection {
+namespace App\Classes\DB;
+
+
+use PDO;
+
+
+class Database {
 	protected $pdo;
 
 	public function __construct () {
 		try {
-			$configs = require __DIR__ . '/../../configs/config.php';
 
-			$conf = $configs['db'];
+			$dns = "mysql:host={$_ENV['DB_HOST']};db_name={$_ENV['DB_NAME']};charset=utf8";
 
-			$dns = "mysql:host={$conf['host']};db_name={$conf['dbname']};charset=utf8";
-
-			$this -> pdo = new PDO($dns, $conf['user'], $conf['password']);
+			$this -> pdo = new PDO($dns, $_ENV['DB_USER'], $_ENV['DB_PASSWORD']);
 
 			$this -> pdo -> setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
