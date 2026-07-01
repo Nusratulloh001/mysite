@@ -3,11 +3,7 @@
 $title = "Home page";
 
 
-require_once './src/layouts/header.php';
-
-
-
-
+require __DIR__ . './../Layouts/header.php';
 
 ?>
 
@@ -25,4 +21,4 @@ require_once './src/layouts/header.php';
 </main>
 
 <?php
-require_once './src/layouts/footer.php';
+require __DIR__ . './../Layouts/footer.php';

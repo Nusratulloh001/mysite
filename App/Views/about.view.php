@@ -2,7 +2,7 @@
 
 $title = "About page";
 
-require_once './src/helpers/functions.php';
+
 require_once './src/layouts/header.php';
 ?>
 

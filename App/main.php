@@ -1,10 +1,18 @@
 <?php
 
+use \App\Classes\Router;
 
 
-use App\Classes\DB\Database;
+$router = new Router();
 
 
-$con = new Database();
+$router -> get('/', 'HomeController');
+$router -> get('/about', 'AboutController');
+$router -> get('/login', 'LoginController');
 
-d($con);
+$router -> post('/login', 'LoginController');
+$router -> post('/Signin', 'SigninController');
+
+
+
+$router -> dispatch();
